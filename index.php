@@ -206,33 +206,6 @@
                                     </a>
                                 </div>
                             </div>
-                            <!-- توسعه دهنده 2 -->
-                            <div class="developer-card">
-                                <div class="developer-avatar">
-                                    <i class="fas fa-user"></i>
-                                </div>
-                                <div class="developer-details">
-                                    <div class="developer-name">Mohammad Omidi Zadeh</div>
-                                    <a href="https://t.me/inovmidi" class="developer-telegram" target="_blank">
-                                        <i class="fab fa-telegram"></i>
-                                        @inovmidi
-                                    </a>
-                                </div>
-                            </div>
-
-                            <!-- توسعه دهنده 3 -->
-                            <div class="developer-card">
-                                <div class="developer-avatar">
-                                    <i class="fas fa-user"></i>
-                                </div>
-                                <div class="developer-details">
-                                    <div class="developer-name">AliAkbar Sadegh</div>
-                                    <a href="https://t.me/aliakbars1383" class="developer-telegram" target="_blank">
-                                        <i class="fab fa-telegram"></i>
-                                        @aliakbars1383
-                                    </a>
-                                </div>
-                            </div>
 
                         </div>
 
