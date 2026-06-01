@@ -254,7 +254,6 @@
             <span id="notificationMessage"></span>
         </div>
     </div>
-
     <!-- اسکریپت‌ها -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/markdown-it/13.0.1/markdown-it.min.js"></script>
     <script src="script.js"></script>
